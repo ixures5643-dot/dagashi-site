@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>だがし処 ちょうちん堂 ｜ お祭り駄菓子屋・出店予定</title>
+<meta name="description" content="ショッピングセンターの催事に出張する移動駄菓子屋「だがし処 ちょうちん堂」。くじ引き・型抜き・懐かしの駄菓子をお祭り価格で。出店予定はこちら。">
+<meta property="og:title" content="だがし処 ちょうちん堂 ｜ 催事出店の駄菓子屋">
+<meta property="og:description" content="ショッピングセンターの催事に出張する移動駄菓子屋。出店予定を掲載中。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DotGothic16&family=Reggae+One&family=Yusei+Magic&family=Zen+Maru+Gothic:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏮</text></svg>">
+</head>
+<body>
+
+<!-- ═══════ 提灯の飾り（画面上部） ═══════ -->
+<div class="rope" aria-hidden="true">
+  <div class="rope__line"></div>
+  <div class="rope__lanterns">
+    <span class="lantern"><i>祭</i></span>
+    <span class="lantern lantern--w"><i>だ</i></span>
+    <span class="lantern"><i>が</i></span>
+    <span class="lantern lantern--w"><i>し</i></span>
+    <span class="lantern"><i>屋</i></span>
+    <span class="lantern lantern--w"><i>台</i></span>
+    <span class="lantern"><i>祭</i></span>
+    <span class="lantern lantern--w"><i>だ</i></span>
+    <span class="lantern"><i>が</i></span>
+    <span class="lantern lantern--w"><i>し</i></span>
+  </div>
+</div>
+
+<!-- ═══════ ヘッダー ═══════ -->
+<header class="hd">
+  <a class="hd__logo" href="#top">
+    <span class="hd__mark">🏮</span>
+    <span class="hd__name" data-shop-name>だがし処 ちょうちん堂</span>
+  </a>
+  <nav class="hd__nav">
+    <a href="#about">お店について</a>
+    <a href="#menu">おしながき</a>
+    <a href="#schedule">出店予定</a>
+    <a href="#invite">出店のご依頼</a>
+    <a href="#contact">お問い合わせ</a>
+  </nav>
+  <button class="hd__burger" id="burger" aria-label="メニューを開く" aria-expanded="false">☰</button>
+</header>
+
+<!-- ═══════ ヒーロー ═══════ -->
+<section class="hero" id="top">
+  <div class="hero__noren" aria-hidden="true">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <div class="hero__inner">
+    <p class="hero__eyebrow">◆ ショッピングセンターの催事に出張する、移動式のお祭り駄菓子屋 ◆</p>
+    <h1 class="hero__title">
+      <span class="hero__title-sub">だがし処</span>
+      <span class="hero__title-main" data-shop-title>ちょうちん堂</span>
+    </h1>
+    <p class="hero__catch">十円玉にぎって、<br class="sp-br">あの夏の屋台へ。</p>
+
+    <div class="hero__next" id="heroNext" hidden>
+      <span class="hero__next-label">次の出店</span>
+      <div class="hero__next-body">
+        <strong id="heroNextVenue">—</strong>
+        <span id="heroNextDate">—</span>
+      </div>
+      <span class="hero__next-count" id="heroNextCount"></span>
+    </div>
+
+    <div class="hero__btns">
+      <a class="btn btn--main" href="#schedule">出店予定を見る</a>
+      <a class="btn btn--sub" href="#invite">出店のご依頼</a>
+    </div>
+  </div>
+  <div class="wave" aria-hidden="true"></div>
+</section>
+
+<!-- ═══════ 流れる告知 ═══════ -->
+<div class="ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <span>🍬 くじ引き１回 ３０円 　🏮 型抜き大会 毎回開催 　🍡 スーパーボールすくい あります 　🍭 駄菓子つめ放題 ５００円 　🎐 現金・PayPay 使えます 　</span>
+    <span>🍬 くじ引き１回 ３０円 　🏮 型抜き大会 毎回開催 　🍡 スーパーボールすくい あります 　🍭 駄菓子つめ放題 ５００円 　🎐 現金・PayPay 使えます 　</span>
+  </div>
+</div>
+
+<!-- ═══════ お店について ═══════ -->
+<section class="sec sec--about" id="about">
+  <div class="wrap">
+    <h2 class="ttl"><span class="ttl__jp">お店について</span><span class="ttl__en">ABOUT</span></h2>
+
+    <div class="about">
+      <div class="about__txt">
+        <p class="about__lead">お祭りは、待ってても来ない。<br>だから、こっちから出かけます。</p>
+        <p>
+          <span data-shop-name>だがし処 ちょうちん堂</span>は、ショッピングセンターの催事に
+          屋台ごとお邪魔する移動式の駄菓子屋です。提灯を吊るして、赤いのれんを下げて、
+          いつもの通路をひと晩だけ縁日に変えてしまいます。
+        </p>
+        <p>
+          並ぶのは、当たりつきのくじ引き、型抜き、ラムネにきなこ棒。
+          十円玉を握りしめて悩む時間ごと、まるっとお持ち帰りください。
+          大人のお客さまには「これ、まだあるんだ」の一言をお土産に。
+        </p>
+      </div>
+      <ul class="about__pts">
+        <li><span class="about__ico">🏮</span><b>屋台まるごと持参</b><p>提灯・のれん・木箱まで一式持ち込み。会場に縁日の一角ができます。</p></li>
+        <li><span class="about__ico">🪙</span><b>十円から遊べる</b><p>お小遣いの範囲で最後まで楽しめる値付け。当たりくじの確率も正直に掲示。</p></li>
+        <li><span class="about__ico">🎏</span><b>体験もセット</b><p>くじ引き・型抜き・スーパーボールすくい。買うだけで終わらせません。</p></li>
+        <li><span class="about__ico">🤝</span><b>催事の規模に合わせます</b><p>間口一間から出店可。通路幅・電源の有無に合わせて構成を調整します。</p></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ おしながき ═══════ -->
+<section class="sec sec--menu" id="menu">
+  <div class="wrap">
+    <h2 class="ttl"><span class="ttl__jp">おしながき</span><span class="ttl__en">MENU</span></h2>
+    <p class="sec__note">※ 品揃えは会場・仕入れによって変わります。価格は税込です。</p>
+
+    <div class="menu">
+      <article class="fuda">
+        <h3 class="fuda__name">当たりくじ引き</h3>
+        <p class="fuda__price">３０<small>円</small></p>
+        <p class="fuda__desc">大当たりは駄菓子つめ合わせ。ハズレなしで必ず一品。</p>
+      </article>
+      <article class="fuda">
+        <h3 class="fuda__name">型抜き</h3>
+        <p class="fuda__price">１００<small>円</small></p>
+        <p class="fuda__desc">成功したら賞金or駄菓子えらび放題。針は貸し出します。</p>
+      </article>
+      <article class="fuda">
+        <h3 class="fuda__name">駄菓子つめ放題</h3>
+        <p class="fuda__price">５００<small>円</small></p>
+        <p class="fuda__desc">専用の袋に入るだけ。ふたが閉まればセーフ。</p>
+      </article>
+      <article class="fuda">
+        <h3 class="fuda__name">スーパーボールすくい</h3>
+        <p class="fuda__price">２００<small>円</small></p>
+        <p class="fuda__desc">ポイ二枚つき。すくえた分はぜんぶお持ち帰り。</p>
+      </article>
+      <article class="fuda">
+        <h3 class="fuda__name">昔ながらの駄菓子</h3>
+        <p class="fuda__price">１０<small>円〜</small></p>
+        <p class="fuda__desc">きなこ棒、ラムネ、あんずボー、うまい棒、ふ菓子ほか常時５０種。</p>
+      </article>
+      <article class="fuda">
+        <h3 class="fuda__name">ラムネ・瓶ジュース</h3>
+        <p class="fuda__price">１５０<small>円</small></p>
+        <p class="fuda__desc">氷水で冷やしています。瓶は回収箱までお願いします。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ 出店予定 ═══════ -->
+<section class="sec sec--sch" id="schedule">
+  <div class="wrap">
+    <h2 class="ttl"><span class="ttl__jp">出店予定</span><span class="ttl__en">SCHEDULE</span></h2>
+    <p class="sec__note">※ 天候・会場の都合で変更になる場合があります。最新はSNSでもお知らせします。</p>
+
+    <div class="sch__bar">
+      <div class="sch__tabs" role="tablist">
+        <button class="sch__tab is-on" data-tab="upcoming" role="tab" aria-selected="true">これからの出店 <span class="cnt" id="cntUpcoming">0</span></button>
+        <button class="sch__tab" data-tab="past" role="tab" aria-selected="false">これまでの出店 <span class="cnt" id="cntPast">0</span></button>
+      </div>
+      <div class="sch__filters">
+        <label class="sr-only" for="filterPref">都道府県でしぼる</label>
+        <select id="filterPref"><option value="">すべての地域</option></select>
+        <label class="sr-only" for="filterText">キーワード検索</label>
+        <input id="filterText" type="search" placeholder="会場名で検索">
+      </div>
+    </div>
+
+    <div class="sch__list" id="schList" role="tabpanel"></div>
+    <p class="sch__empty" id="schEmpty" hidden>該当する出店予定はまだありません。</p>
+
+    <div class="sch__admin-open">
+      <button class="btn btn--wood" id="adminToggle" aria-expanded="false">🔧 店主用：出店予定を入力する</button>
+    </div>
+
+    <!-- ── 管理パネル ── -->
+    <div class="admin" id="admin" hidden>
+      <div class="admin__head">
+        <h3>出店予定の管理</h3>
+        <p>このブラウザに保存されます。他の端末や公開サイトへ移すときは <b>書き出し</b> したJSONを使ってください。</p>
+      </div>
+
+      <form class="admin__form" id="gigForm">
+        <input type="hidden" id="gigId">
+        <div class="fld fld--wide">
+          <label for="gigVenue">会場名 <em>必須</em></label>
+          <input id="gigVenue" required placeholder="例）イオンモール○○ 夏まつり">
+        </div>
+        <div class="fld">
+          <label for="gigPref">都道府県</label>
+          <select id="gigPref"></select>
+        </div>
+        <div class="fld">
+          <label for="gigPlace">場所の詳細</label>
+          <input id="gigPlace" placeholder="例）1F センターコート">
+        </div>
+        <div class="fld">
+          <label for="gigStart">開始日 <em>必須</em></label>
+          <input id="gigStart" type="date" required>
+        </div>
+        <div class="fld">
+          <label for="gigEnd">終了日 <small>（同日なら空欄）</small></label>
+          <input id="gigEnd" type="date">
+        </div>
+        <div class="fld">
+          <label for="gigOpen">開店時刻</label>
+          <input id="gigOpen" type="time" value="10:00">
+        </div>
+        <div class="fld">
+          <label for="gigClose">閉店時刻</label>
+          <input id="gigClose" type="time" value="18:00">
+        </div>
+        <div class="fld fld--wide">
+          <label for="gigNote">ひとこと・出店内容</label>
+          <textarea id="gigNote" rows="2" placeholder="例）くじ引きと型抜きのみ。雨天決行。"></textarea>
+        </div>
+        <div class="fld fld--wide fld--check">
+          <label><input type="checkbox" id="gigCancel"> 中止・延期になった</label>
+        </div>
+        <div class="admin__btns">
+          <button type="submit" class="btn btn--main" id="gigSubmit">この予定を追加する</button>
+          <button type="button" class="btn btn--ghost" id="gigReset">入力をクリア</button>
+        </div>
+      </form>
+
+      <div class="admin__tools">
+        <button class="btn btn--ghost" id="btnExport">📤 JSONに書き出す</button>
+        <label class="btn btn--ghost" for="fileImport">📥 JSONを読み込む</label>
+        <input type="file" id="fileImport" accept="application/json,.json" hidden>
+        <button class="btn btn--ghost" id="btnPrint">🖨 予定を印刷する</button>
+        <button class="btn btn--danger" id="btnClear">🗑 ぜんぶ消す</button>
+      </div>
+      <p class="admin__msg" id="adminMsg" role="status"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ 出店のご依頼 ═══════ -->
+<section class="sec sec--invite" id="invite">
+  <div class="wrap">
+    <h2 class="ttl"><span class="ttl__jp">出店のご依頼</span><span class="ttl__en">FOR ORGANIZERS</span></h2>
+    <p class="sec__note">ショッピングセンターの催事ご担当者さま・商店会・自治会のみなさまへ</p>
+
+    <div class="invite">
+      <ol class="invite__steps">
+        <li><b>ご相談</b><p>開催日・会場の広さ・想定来場者数をお知らせください。空き状況をお返しします。</p></li>
+        <li><b>お見積り</b><p>出店料・売上歩合どちらの形式でも対応。必要な設備をまとめてご提示します。</p></li>
+        <li><b>設営</b><p>開場の２時間前に搬入。屋台一式を持ち込むので、区画をご用意いただくだけで大丈夫です。</p></li>
+        <li><b>当日〜撤収</b><p>ゴミ・什器はすべて持ち帰り。原状回復までが出店です。</p></li>
+      </ol>
+      <dl class="invite__spec">
+        <div><dt>必要区画</dt><dd>間口1.8m × 奥行1.8m 〜（応相談）</dd></div>
+        <div><dt>電源</dt><dd>100V 500W 程度（無くても営業可）</dd></div>
+        <div><dt>営業許可</dt><dd>菓子小売のため保健所許可は不要。賠償責任保険 加入済み</dd></div>
+        <div><dt>出店エリア</dt><dd>会場までお伺いします（遠方は交通費のみ別途）</dd></div>
+        <div><dt>キャンセル</dt><dd>７日前まで無料</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ お問い合わせ ═══════ -->
+<section class="sec sec--contact" id="contact">
+  <div class="wrap">
+    <h2 class="ttl"><span class="ttl__jp">お問い合わせ</span><span class="ttl__en">CONTACT</span></h2>
+    <div class="contact">
+      <p class="contact__lead">出店のご依頼、当日の場所のご確認など、お気軽にどうぞ。</p>
+      <div class="contact__rows">
+        <a class="contact__row" id="cTel" href="#"><span>お電話</span><b>—</b></a>
+        <a class="contact__row" id="cMail" href="#"><span>メール</span><b>—</b></a>
+        <a class="contact__row" id="cX" href="#" target="_blank" rel="noopener"><span>X（旧Twitter）</span><b>—</b></a>
+        <a class="contact__row" id="cIg" href="#" target="_blank" rel="noopener"><span>Instagram</span><b>—</b></a>
+      </div>
+      <p class="contact__note">受付時間 10:00〜19:00 ／ 出店中はお電話に出られないことがあります。</p>
+    </div>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="ft__lanterns" aria-hidden="true"><span>🏮</span><span>🏮</span><span>🏮</span></div>
+  <p class="ft__name" data-shop-name>だがし処 ちょうちん堂</p>
+  <p class="ft__copy">&copy; <span id="year"></span> <span data-shop-name>だがし処 ちょうちん堂</span></p>
+</footer>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
